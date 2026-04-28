@@ -1,0 +1,13 @@
+.CalContainer{
+    border:white;
+    border-style: groove;
+    padding: 4%;
+    border-radius:20px;
+}
+.body{
+    background-color:#02CCFE;
+    color:black;
+}
+.inputs{
+    border-style:hidden;
+}

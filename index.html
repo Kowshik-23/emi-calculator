@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EMI Calculator</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="body text-light">
+    <div class="container">
+        <h1 class="text-center mb-5">EMI Calculator</h1>
+        <div class="d-flex flex-column CalContainer m-5">
+            <h5>Enter Loan Amount</h5>
+            <input class="mb-3 inputs" type="text" name="" id="LoanAmount" placeholder="Loan Amount" required>
+            <h5>Annual Interest</h5>
+            <input class="mb-3 inputs" type="text" name="" id="AnnualInterest" placeholder="Annual Interest %" required>
+            <h5>Years</h5>
+            <input class="mb-3 inputs" type="text" name="" id="Years" placeholder="Years" required>
+            <h5>EMI</h5>
+            <input class="mb-4 inputs" type="text" name="" id="EMI">
+            <div class="text-center border-inset">
+                <button class="btn btn-outline-primary bg-light" onclick="CalcEMI()">Generate EMI</button>
+            </div>
+            <p class="text-center text-danger" id="ErrorMessage"></p>
+        </div> 
+        
+    </div>
+<script src="learn.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
